@@ -1,0 +1,7 @@
+{
+  "framework": "docusaurus",
+  "rootDirectory": "docs",
+  "buildCommand": "npm run build",
+  "outputDirectory": "build",
+  "installCommand": "npm install"
+}
